@@ -1,7 +1,7 @@
 //CartSection.jsx
 
 import React, { useMemo } from "react";
-import { useCart } from "../../context/AppContext";
+import { useCart } from "../../Context/AppContext";
 import { Link } from "react-router-dom";
 
 export default function CartSection() {

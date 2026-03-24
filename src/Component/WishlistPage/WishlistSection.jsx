@@ -2,7 +2,7 @@
 
 import React, { useMemo } from "react";
 import { Link } from "react-router-dom";
-import { useCart, useWishlist } from "../../context/AppContext";
+import { useCart, useWishlist } from "../../Context/AppContext";
 
 // Ideally import from a shared source so IDs match everywhere
 const productsCatalog = [
